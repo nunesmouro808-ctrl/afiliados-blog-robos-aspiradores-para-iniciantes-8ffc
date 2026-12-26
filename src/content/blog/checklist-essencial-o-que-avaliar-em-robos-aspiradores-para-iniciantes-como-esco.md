@@ -2,7 +2,7 @@
 title: "Checklist Essencial: O Que Avaliar em Robôs Aspiradores para Iniciantes como escolher Antes de Fechar Pedido"
 description: "Descubra os principais critérios para escolher o melhor robô aspirador de acordo com suas necessidades e preferências. Confira nossa análise detalhada neste guia completo."
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-essencial-o-que-avaliar-em-robos-aspiradores-para-iniciantes-como-esco.jpg"
+heroImage: "https://images.pexels.com/photos/7641001/pexels-photo-7641001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "escolher melhor opção"

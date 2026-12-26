@@ -2,7 +2,7 @@
 title: "Iniciante em Robôs Aspiradores para Iniciantes como escolher? Comece por Este Roteiro Simples"
 description: "Iniciante em Robôs Aspiradores para Iniciantes como escolher? Comece por Este Roteiro Simples"
 pubDate: "2026-12-26"
-heroImage: "/images/iniciante-em-robos-aspiradores-para-iniciantes-como-escolher-comece-por-este-rot.jpg"
+heroImage: "https://images.pexels.com/photos/7641262/pexels-photo-7641262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robo Aspirador"
   - "Limpeza Automática"

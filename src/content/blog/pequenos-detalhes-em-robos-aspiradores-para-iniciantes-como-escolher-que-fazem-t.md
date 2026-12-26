@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Robôs Aspiradores para Iniciantes como escolher Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Robôs Aspiradores para Iniciantes como escolher Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-26"
-heroImage: "/images/pequenos-detalhes-em-robos-aspiradores-para-iniciantes-como-escolher-que-fazem-t.jpg"
+heroImage: "https://images.pexels.com/photos/10567506/pexels-photo-10567506.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspiradores"
   - "Limpeza Automática"

@@ -2,7 +2,7 @@
 title: "Qual Marca de Robôs Aspiradores para Iniciantes como escolher Tem Melhor Assistência e Garantia?"
 description: "Qual Marca de Robôs Aspiradores para Iniciantes como escolher Tem Melhor Assistência e Garantia?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-marca-de-robos-aspiradores-para-iniciantes-como-escolher-tem-melhor-assiste.jpg"
+heroImage: "https://images.pexels.com/photos/23224679/pexels-photo-23224679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "iniciantes"

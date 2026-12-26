@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom Robôs Aspiradores para Iniciantes como escolher"
 description: "Antes e Depois: O Impacto Real de Usar um Bom Robôs Aspiradores para Iniciantes como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-robos-aspiradores-para-iniciantes-c.jpg"
+heroImage: "https://images.pexels.com/photos/10567507/pexels-photo-10567507.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robo aspirador"
   - "iniciantes"

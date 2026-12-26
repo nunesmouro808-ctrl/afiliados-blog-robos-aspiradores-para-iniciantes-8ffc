@@ -2,7 +2,7 @@
 title: "Manutenção de Robôs Aspiradores para Iniciantes como escolher: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Robôs Aspiradores para Iniciantes como escolher: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-26"
-heroImage: "/images/manutencao-de-robos-aspiradores-para-iniciantes-como-escolher-cuidados-simples-q.jpg"
+heroImage: "https://images.pexels.com/photos/4107248/pexels-photo-4107248.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Manutenção de aparelhos eletrônicos"

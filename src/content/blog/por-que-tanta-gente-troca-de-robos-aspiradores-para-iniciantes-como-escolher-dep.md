@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Robôs Aspiradores para Iniciantes como escolher Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Robôs Aspiradores para Iniciantes como escolher Depois de Poucos Meses?"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-tanta-gente-troca-de-robos-aspiradores-para-iniciantes-como-escolher-dep.jpg"
+heroImage: "https://images.pexels.com/photos/10567507/pexels-photo-10567507.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador Inicial"
   - "Troca de Robôs Aspiradores"

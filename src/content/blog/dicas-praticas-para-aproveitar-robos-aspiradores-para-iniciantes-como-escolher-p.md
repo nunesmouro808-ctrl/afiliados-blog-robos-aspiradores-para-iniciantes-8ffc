@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Robôs Aspiradores para Iniciantes como escolher por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Robôs Aspiradores para Iniciantes como escolher por Muito Mais Tempo"
 pubDate: "2026-12-26"
-heroImage: "/images/dicas-praticas-para-aproveitar-robos-aspiradores-para-iniciantes-como-escolher-p.jpg"
+heroImage: "https://images.pexels.com/photos/7641001/pexels-photo-7641001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "limpeza"
   - "robô aspirador"
