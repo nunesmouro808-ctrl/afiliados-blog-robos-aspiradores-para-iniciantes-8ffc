@@ -2,7 +2,7 @@
 title: "Batalha de configurações: robôs aspiradores para iniciantes erros comuns versus casa limpa"
 description: "Descubra os principais erros ao comprar um robô aspirador e entenda como escolher o modelo ideal para sua casa. Dicas práticas e comparativos detalhados te ajudam a tomar uma decisão informada."
 pubDate: "2026-12-26"
-heroImage: "/images/batalha-de-configuracoes-robos-aspiradores-para-iniciantes-erros-comuns-versus-c.jpg"
+heroImage: "https://images.pexels.com/photos/7641262/pexels-photo-7641262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô aspirador"
   - "dicas"

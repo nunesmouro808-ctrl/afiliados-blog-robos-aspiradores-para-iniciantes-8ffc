@@ -2,7 +2,7 @@
 title: "Qual o impacto de robôs aspiradores para iniciantes erros comuns na vida útil do motor?"
 description: "Evite erros comuns que comprometem o motor do seu aspirador robô e aumente a vida útil desse indispensável gadget doméstico."
 pubDate: "2026-12-26"
-heroImage: "/images/qual-o-impacto-de-robos-aspiradores-para-iniciantes-erros-comuns-na-vida-util-do.jpg"
+heroImage: "https://images.pexels.com/photos/7641262/pexels-photo-7641262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aspirador robô"
   - "manutenção motor"

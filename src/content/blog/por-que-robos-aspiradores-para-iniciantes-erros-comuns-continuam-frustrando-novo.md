@@ -2,7 +2,7 @@
 title: "Por que robôs aspiradores para iniciantes erros comuns continuam frustrando novos donos?"
 description: "Por que robôs aspiradores para iniciantes erros comuns continuam frustrando novos donos?"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-robos-aspiradores-para-iniciantes-erros-comuns-continuam-frustrando-novo.jpg"
+heroImage: "https://images.pexels.com/photos/10567358/pexels-photo-10567358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

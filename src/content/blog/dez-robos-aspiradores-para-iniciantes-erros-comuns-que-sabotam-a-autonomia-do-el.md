@@ -2,7 +2,7 @@
 title: "Dez robôs aspiradores para iniciantes erros comuns que sabotam a autonomia do eletro"
 description: "Dez robôs aspiradores para iniciantes erros comuns que sabotam a autonomia do eletro"
 pubDate: "2026-12-26"
-heroImage: "/images/dez-robos-aspiradores-para-iniciantes-erros-comuns-que-sabotam-a-autonomia-do-el.jpg"
+heroImage: "https://images.pexels.com/photos/8566447/pexels-photo-8566447.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "dicas limpeza"

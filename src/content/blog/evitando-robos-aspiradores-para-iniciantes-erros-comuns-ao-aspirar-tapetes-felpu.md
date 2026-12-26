@@ -2,7 +2,7 @@
 title: "Evitando robôs aspiradores para iniciantes erros comuns ao aspirar tapetes felpudos"
 description: "Evitando robôs aspiradores para iniciantes erros comuns ao aspirar tapetes felpudos"
 pubDate: "2026-12-26"
-heroImage: "/images/evitando-robos-aspiradores-para-iniciantes-erros-comuns-ao-aspirar-tapetes-felpu.jpg"
+heroImage: "https://images.pexels.com/photos/23224679/pexels-photo-23224679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "tapete felpudo"

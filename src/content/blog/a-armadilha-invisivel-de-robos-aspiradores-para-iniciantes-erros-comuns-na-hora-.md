@@ -2,7 +2,7 @@
 title: "A armadilha invisível de robôs aspiradores para iniciantes erros comuns na hora da compra"
 description: "A armadilha invisível de robôs aspiradores para iniciantes erros comuns na hora da compra"
 pubDate: "2026-12-26"
-heroImage: "/images/a-armadilha-invisivel-de-robos-aspiradores-para-iniciantes-erros-comuns-na-hora-.jpg"
+heroImage: "https://images.pexels.com/photos/6856821/pexels-photo-6856821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "compra inteligente"

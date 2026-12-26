@@ -2,7 +2,7 @@
 title: "Cuidado com robôs aspiradores para iniciantes erros comuns ao mapear a casa toda"
 description: "Cuidado com robôs aspiradores para iniciantes erros comuns ao mapear a casa toda"
 pubDate: "2026-12-26"
-heroImage: "/images/cuidado-com-robos-aspiradores-para-iniciantes-erros-comuns-ao-mapear-a-casa-toda.jpg"
+heroImage: "https://images.pexels.com/photos/10567349/pexels-photo-10567349.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "mapeamento casa"

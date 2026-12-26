@@ -2,7 +2,7 @@
 title: "Pare agora se você faz estes robôs aspiradores para iniciantes erros comuns na manutenção"
 description: "Pare agora se você faz estes robôs aspiradores para iniciantes erros comuns na manutenção"
 pubDate: "2026-12-26"
-heroImage: "/images/pare-agora-se-voce-faz-estes-robos-aspiradores-para-iniciantes-erros-comuns-na-m.jpg"
+heroImage: "https://images.pexels.com/photos/10567503/pexels-photo-10567503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robôs Aspiradores"
   - "Manutenção de Eletrodomésticos"

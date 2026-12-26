@@ -2,7 +2,7 @@
 title: "Sete robôs aspiradores para iniciantes erros comuns que zeram a bateria do seu robô"
 description: "Sete robôs aspiradores para iniciantes erros comuns que zeram a bateria do seu robô"
 pubDate: "2026-12-26"
-heroImage: "/images/sete-robos-aspiradores-para-iniciantes-erros-comuns-que-zeram-a-bateria-do-seu-r.jpg"
+heroImage: "https://images.pexels.com/photos/7641409/pexels-photo-7641409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "duração da bateria"

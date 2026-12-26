@@ -2,7 +2,7 @@
 title: "Como evitar robôs aspiradores para iniciantes erros comuns antes da primeira faxina"
 description: "Como evitar robôs aspiradores para iniciantes erros comuns antes da primeira faxina"
 pubDate: "2026-12-26"
-heroImage: "/images/como-evitar-robos-aspiradores-para-iniciantes-erros-comuns-antes-da-primeira-fax.jpg"
+heroImage: "https://images.pexels.com/photos/7641488/pexels-photo-7641488.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robo Aspirador"
   - "Dicas de Limpeza"

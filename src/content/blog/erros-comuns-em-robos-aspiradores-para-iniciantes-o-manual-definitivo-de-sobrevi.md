@@ -2,7 +2,7 @@
 title: "Erros comuns em robôs aspiradores para iniciantes: o manual definitivo de sobrevivência"
 description: "Erros comuns em robôs aspiradores para iniciantes: o manual definitivo de sobrevivência"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-comuns-em-robos-aspiradores-para-iniciantes-o-manual-definitivo-de-sobrevi.jpg"
+heroImage: "https://images.pexels.com/photos/10567499/pexels-photo-10567499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

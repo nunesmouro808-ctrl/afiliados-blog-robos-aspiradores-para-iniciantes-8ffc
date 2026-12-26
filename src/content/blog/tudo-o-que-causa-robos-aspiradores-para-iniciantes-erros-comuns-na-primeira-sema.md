@@ -2,7 +2,7 @@
 title: "Tudo o que causa robôs aspiradores para iniciantes erros comuns na primeira semana de uso"
 description: "Tudo o que causa robôs aspiradores para iniciantes erros comuns na primeira semana de uso"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-causa-robos-aspiradores-para-iniciantes-erros-comuns-na-primeira-sema.jpg"
+heroImage: "https://images.pexels.com/photos/10567501/pexels-photo-10567501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "manutenção de limpeza automática"

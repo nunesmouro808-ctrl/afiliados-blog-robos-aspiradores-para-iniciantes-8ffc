@@ -2,7 +2,7 @@
 title: "Robôs Aspiradores para Iniciantes erros comuns: o que estraga seu aparelho no 1º mês"
 description: "Robôs Aspiradores para Iniciantes erros comuns: o que estraga seu aparelho no 1º mês"
 pubDate: "2026-12-26"
-heroImage: "/images/robos-aspiradores-para-iniciantes-erros-comuns-o-que-estraga-seu-aparelho-no-1-m.jpg"
+heroImage: "https://images.pexels.com/photos/36714300/pexels-photo-36714300.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "iniciantes"

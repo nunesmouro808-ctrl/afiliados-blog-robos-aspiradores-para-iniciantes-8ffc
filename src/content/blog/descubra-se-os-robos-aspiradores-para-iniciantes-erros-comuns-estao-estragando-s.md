@@ -2,7 +2,7 @@
 title: "Descubra se os robôs aspiradores para iniciantes erros comuns estão estragando seu piso"
 description: "Descubra os erros comuns ao usar robôs aspiradores e como proteger seu piso. Saiba o que observar antes de comprar um modelo para iniciantes."
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-se-os-robos-aspiradores-para-iniciantes-erros-comuns-estao-estragando-s.jpg"
+heroImage: "https://images.pexels.com/photos/7641488/pexels-photo-7641488.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Proteção do Piso"

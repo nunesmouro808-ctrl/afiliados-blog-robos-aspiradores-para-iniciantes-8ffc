@@ -2,7 +2,7 @@
 title: "Análise sincera: robôs aspiradores para iniciantes erros comuns que todo mundo comete"
 description: "Análise sincera: robôs aspiradores para iniciantes erros comuns que todo mundo comete"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-sincera-robos-aspiradores-para-iniciantes-erros-comuns-que-todo-mundo-co.jpg"
+heroImage: "https://images.pexels.com/photos/10567358/pexels-photo-10567358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "analise"
   - "sincera"

@@ -2,7 +2,7 @@
 title: "Guia anti-frustração: robôs aspiradores para iniciantes erros comuns que travam as rodinhas"
 description: "Descubra os principais erros que iniciantes cometem ao usar robôs aspiradores e aprenda a evitar travamentos nas rodinhas. Dicas práticas para otimizar o desempenho do seu assistente doméstico."
 pubDate: "2026-12-26"
-heroImage: "/images/guia-anti-frustracao-robos-aspiradores-para-iniciantes-erros-comuns-que-travam-a.jpg"
+heroImage: "https://images.pexels.com/photos/6856821/pexels-photo-6856821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "limpeza automática"
