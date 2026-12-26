@@ -2,7 +2,7 @@
 title: "Guia de decisão rápida: Robôs Aspiradores para Iniciantes vale a pena para você?"
 description: "Descubra se um robô aspirador é realmente o que você precisa para sua casa. Neste guia completo, vamos te ajudar a tomar uma decisão informada e economizar tempo e dinheiro."
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-decisao-rapida-robos-aspiradores-para-iniciantes-vale-a-pena-para-voce.jpg"
+heroImage: "https://images.pexels.com/photos/4107253/pexels-photo-4107253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "decida rápido"

@@ -2,7 +2,7 @@
 title: "Rotina automatizada: entenda se Robôs Aspiradores para Iniciantes vale a pena"
 description: "Descubra se os robôs aspiradores são uma boa escolha para iniciantes. Conheça as vantagens e desvantagens desses dispositivos automáticos de limpeza."
 pubDate: "2026-12-26"
-heroImage: "/images/rotina-automatizada-entenda-se-robos-aspiradores-para-iniciantes-vale-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/35147280/pexels-photo-35147280.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "automação residencial"

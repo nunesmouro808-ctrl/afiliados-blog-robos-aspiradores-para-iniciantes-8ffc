@@ -2,7 +2,7 @@
 title: "Desvendando o mito: Robôs Aspiradores para Iniciantes vale a pena no dia a dia?"
 description: "Desvendando o mito: Robôs Aspiradores para Iniciantes vale a pena no dia a dia?"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-o-mito-robos-aspiradores-para-iniciantes-vale-a-pena-no-dia-a-dia.jpg"
+heroImage: "https://images.pexels.com/photos/10567503/pexels-photo-10567503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "automação doméstica"

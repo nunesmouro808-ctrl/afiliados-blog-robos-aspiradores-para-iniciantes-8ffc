@@ -2,7 +2,7 @@
 title: "O que as marcas não te contam sobre se Robôs Aspiradores para Iniciantes vale a pena"
 description: "O que as marcas não te contam sobre se Robôs Aspiradores para Iniciantes vale a pena"
 pubDate: "2026-12-26"
-heroImage: "/images/o-que-as-marcas-nao-te-contam-sobre-se-robos-aspiradores-para-iniciantes-vale-a-.jpg"
+heroImage: "https://images.pexels.com/photos/36788077/pexels-photo-36788077.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

@@ -2,7 +2,7 @@
 title: "Como saber se Robôs Aspiradores para Iniciantes vale a pena para o seu bolso?"
 description: "Como saber se Robôs Aspiradores para Iniciantes vale a pena para o seu bolso?"
 pubDate: "2026-12-26"
-heroImage: "/images/como-saber-se-robos-aspiradores-para-iniciantes-vale-a-pena-para-o-seu-bolso.jpg"
+heroImage: "https://images.pexels.com/photos/7641001/pexels-photo-7641001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "iniciantes"

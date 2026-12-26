@@ -2,7 +2,7 @@
 title: "Análise sincera: Robôs Aspiradores para Iniciantes vale a pena em casas com pets?"
 description: "Análise sincera: Robôs Aspiradores para Iniciantes vale a pena em casas com pets?"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-sincera-robos-aspiradores-para-iniciantes-vale-a-pena-em-casas-com-pets.jpg"
+heroImage: "https://images.pexels.com/photos/27176669/pexels-photo-27176669.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "analise"
   - "sincera"

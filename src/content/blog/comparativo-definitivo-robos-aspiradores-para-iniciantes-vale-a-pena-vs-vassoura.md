@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: Robôs Aspiradores para Iniciantes vale a pena vs. vassoura tradicional"
 description: "Comparativo definitivo: Robôs Aspiradores para Iniciantes vale a pena vs. vassoura tradicional"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-definitivo-robos-aspiradores-para-iniciantes-vale-a-pena-vs-vassoura.jpg"
+heroImage: "https://images.pexels.com/photos/10567358/pexels-photo-10567358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "limpeza doméstica"
   - "robôs aspiradores"

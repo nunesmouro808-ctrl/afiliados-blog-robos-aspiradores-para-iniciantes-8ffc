@@ -2,7 +2,7 @@
 title: "Robôs Aspiradores para Iniciantes vale a pena mesmo tendo casa pequena?"
 description: "Robôs Aspiradores para Iniciantes vale a pena mesmo tendo casa pequena?"
 pubDate: "2026-12-26"
-heroImage: "/images/robos-aspiradores-para-iniciantes-vale-a-pena-mesmo-tendo-casa-pequena.jpg"
+heroImage: "https://images.pexels.com/photos/10567503/pexels-photo-10567503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "casa pequena"

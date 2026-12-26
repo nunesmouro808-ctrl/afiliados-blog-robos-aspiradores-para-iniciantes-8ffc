@@ -2,7 +2,7 @@
 title: "Vale cada centavo? Descubra se Robôs Aspiradores para Iniciantes vale a pena"
 description: "Vale cada centavo? Descubra se Robôs Aspiradores para Iniciantes vale a pena"
 pubDate: "2026-12-26"
-heroImage: "/images/vale-cada-centavo-descubra-se-robos-aspiradores-para-iniciantes-vale-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/40645001/pexels-photo-40645001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza doméstica"

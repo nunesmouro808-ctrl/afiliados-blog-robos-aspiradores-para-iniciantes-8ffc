@@ -2,7 +2,7 @@
 title: "Será que Robôs Aspiradores para Iniciantes vale a pena ou é só moda passageira?"
 description: "Descubra se vale realmente a pena investir em um robô aspirador para iniciantes ou se é apenas uma moda passageira. Saiba tudo sobre os prós e contras desses aparelhos."
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-robos-aspiradores-para-iniciantes-vale-a-pena-ou-e-so-moda-passageira.jpg"
+heroImage: "https://images.pexels.com/photos/6856824/pexels-photo-6856824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "limpeza doméstica"

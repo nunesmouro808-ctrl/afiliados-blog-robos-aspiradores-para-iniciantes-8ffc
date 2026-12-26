@@ -2,7 +2,7 @@
 title: "Primeira compra: afinal, Robôs Aspiradores para Iniciantes vale a pena?"
 description: "Primeira compra: afinal, Robôs Aspiradores para Iniciantes vale a pena?"
 pubDate: "2026-12-26"
-heroImage: "/images/primeira-compra-afinal-robos-aspiradores-para-iniciantes-vale-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/10567503/pexels-photo-10567503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Limpeza Inteligente"

@@ -2,7 +2,7 @@
 title: "Erros que fazem você duvidar se Robôs Aspiradores para Iniciantes vale a pena"
 description: "Erros que fazem você duvidar se Robôs Aspiradores para Iniciantes vale a pena"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-que-fazem-voce-duvidar-se-robos-aspiradores-para-iniciantes-vale-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/4107253/pexels-photo-4107253.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "iniciantes"

@@ -2,7 +2,7 @@
 title: "Por que todo novato erra ao comprar Robôs Aspiradores para Iniciantes vale a pena?"
 description: "Por que todo novato erra ao comprar Robôs Aspiradores para Iniciantes vale a pena?"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-todo-novato-erra-ao-comprar-robos-aspiradores-para-iniciantes-vale-a-pen.jpg"
+heroImage: "https://images.pexels.com/photos/5699181/pexels-photo-5699181.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Iniciante"

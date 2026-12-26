@@ -2,7 +2,7 @@
 title: "Testei por 30 dias: Robôs Aspiradores para Iniciantes vale a pena na prática?"
 description: "Descubra se os robôs aspiradores para iniciantes valem a pena na prática após 30 dias de uso intensivo. Conheça as vantagens e desvantagens reais desses dispositivos."
 pubDate: "2026-12-26"
-heroImage: "/images/testei-por-30-dias-robos-aspiradores-para-iniciantes-vale-a-pena-na-pratica.jpg"
+heroImage: "https://images.pexels.com/photos/6856821/pexels-photo-6856821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "iniciantes"

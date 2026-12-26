@@ -2,7 +2,7 @@
 title: "Pense duas vezes antes de investir: Robôs Aspiradores para Iniciantes vale a pena?"
 description: "Pense duas vezes antes de investir: Robôs Aspiradores para Iniciantes vale a pena?"
 pubDate: "2026-12-26"
-heroImage: "/images/pense-duas-vezes-antes-de-investir-robos-aspiradores-para-iniciantes-vale-a-pena.jpg"
+heroImage: "https://images.pexels.com/photos/10567357/pexels-photo-10567357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "tecnologia doméstica"

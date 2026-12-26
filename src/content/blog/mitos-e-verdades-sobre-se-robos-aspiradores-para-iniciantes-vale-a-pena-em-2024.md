@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre se Robôs Aspiradores para Iniciantes vale a pena em 2024"
 description: "Mitos e verdades sobre se Robôs Aspiradores para Iniciantes vale a pena em 2024"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-se-robos-aspiradores-para-iniciantes-vale-a-pena-em-2024.jpg"
+heroImage: "https://images.pexels.com/photos/36714300/pexels-photo-36714300.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "limpeza automática"

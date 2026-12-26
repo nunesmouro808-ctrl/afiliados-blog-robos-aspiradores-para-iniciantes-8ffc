@@ -2,7 +2,7 @@
 title: "Sua casa realmente precisa disso? Descubra se Robôs Aspiradores para Iniciantes vale a pena"
 description: "Sua casa realmente precisa disso? Descubra se Robôs Aspiradores para Iniciantes vale a pena"
 pubDate: "2026-12-26"
-heroImage: "/images/sua-casa-realmente-precisa-disso-descubra-se-robos-aspiradores-para-iniciantes-v.jpg"
+heroImage: "https://images.pexels.com/photos/4107240/pexels-photo-4107240.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza doméstica"

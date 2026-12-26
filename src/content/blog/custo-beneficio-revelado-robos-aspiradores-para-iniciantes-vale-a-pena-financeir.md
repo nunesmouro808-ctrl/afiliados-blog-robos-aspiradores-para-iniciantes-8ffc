@@ -2,7 +2,7 @@
 title: "Custo-benefício revelado: Robôs Aspiradores para Iniciantes vale a pena financeiramente?"
 description: "Custo-benefício revelado: Robôs Aspiradores para Iniciantes vale a pena financeiramente?"
 pubDate: "2026-12-26"
-heroImage: "/images/custo-beneficio-revelado-robos-aspiradores-para-iniciantes-vale-a-pena-financeir.jpg"
+heroImage: "https://images.pexels.com/photos/10567506/pexels-photo-10567506.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "custo benefício"
