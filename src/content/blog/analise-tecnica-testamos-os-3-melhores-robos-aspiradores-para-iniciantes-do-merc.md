@@ -2,7 +2,7 @@
 title: "Análise técnica: testamos os 3 melhores Robôs Aspiradores para Iniciantes do mercado atual"
 description: "Análise técnica: testamos os 3 melhores Robôs Aspiradores para Iniciantes do mercado atual"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-tecnica-testamos-os-3-melhores-robos-aspiradores-para-iniciantes-do-merc.jpg"
+heroImage: "https://images.pexels.com/photos/40645001/pexels-photo-40645001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "aspirador"
   - "limpeza automática"

@@ -2,7 +2,7 @@
 title: "Será o fim da faxina pesada? Avaliando o impacto dos Robôs Aspiradores para Iniciantes na rotina"
 description: "Será o fim da faxina pesada? Avaliando o impacto dos Robôs Aspiradores para Iniciantes na rotina"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-o-fim-da-faxina-pesada-avaliando-o-impacto-dos-robos-aspiradores-para-inici.jpg"
+heroImage: "https://images.pexels.com/photos/6856824/pexels-photo-6856824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "tecnologia doméstica"

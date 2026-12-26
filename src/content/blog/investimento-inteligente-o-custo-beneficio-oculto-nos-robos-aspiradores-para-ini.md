@@ -2,7 +2,7 @@
 title: "Investimento inteligente: o custo-benefício oculto nos Robôs Aspiradores para Iniciantes"
 description: "Investimento inteligente: o custo-benefício oculto nos Robôs Aspiradores para Iniciantes"
 pubDate: "2026-12-26"
-heroImage: "/images/investimento-inteligente-o-custo-beneficio-oculto-nos-robos-aspiradores-para-ini.jpg"
+heroImage: "https://images.pexels.com/photos/10567358/pexels-photo-10567358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Limpeza Inteligente"

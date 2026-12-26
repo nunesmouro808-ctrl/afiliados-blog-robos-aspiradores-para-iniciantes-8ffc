@@ -2,7 +2,7 @@
 title: "Passo a passo definitivo para configurar seus novos Robôs Aspiradores para Iniciantes em 5 minutos"
 description: "Passo a passo definitivo para configurar seus novos Robôs Aspiradores para Iniciantes em 5 minutos"
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-definitivo-para-configurar-seus-novos-robos-aspiradores-para-inici.jpg"
+heroImage: "https://images.pexels.com/photos/7641262/pexels-photo-7641262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Configuração Rápida"

@@ -2,7 +2,7 @@
 title: "Quanto custa realmente manter Robôs Aspiradores para Iniciantes no orçamento mensal?"
 description: "Quanto custa realmente manter Robôs Aspiradores para Iniciantes no orçamento mensal?"
 pubDate: "2026-12-26"
-heroImage: "/images/quanto-custa-realmente-manter-robos-aspiradores-para-iniciantes-no-orcamento-men.jpg"
+heroImage: "https://images.pexels.com/photos/7641001/pexels-photo-7641001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robo Aspirador"
   - "Limpeza Automática"

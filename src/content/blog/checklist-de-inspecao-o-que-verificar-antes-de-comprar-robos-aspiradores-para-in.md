@@ -2,7 +2,7 @@
 title: "Checklist de inspeção: o que verificar antes de comprar Robôs Aspiradores para Iniciantes usados"
 description: "Checklist de inspeção: o que verificar antes de comprar Robôs Aspiradores para Iniciantes usados"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-de-inspecao-o-que-verificar-antes-de-comprar-robos-aspiradores-para-in.jpg"
+heroImage: "https://images.pexels.com/photos/12234106/pexels-photo-12234106.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robo aspirador usado"
   - "checklist inspecao"

@@ -2,7 +2,7 @@
 title: "Entenda de uma vez por todas a potência de sucção nos Robôs Aspiradores para Iniciantes"
 description: "Entenda de uma vez por todas a potência de sucção nos Robôs Aspiradores para Iniciantes"
 pubDate: "2026-12-26"
-heroImage: "/images/entenda-de-uma-vez-por-todas-a-potencia-de-succao-nos-robos-aspiradores-para-ini.jpg"
+heroImage: "https://images.pexels.com/photos/10567357/pexels-photo-10567357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "potência sucção"

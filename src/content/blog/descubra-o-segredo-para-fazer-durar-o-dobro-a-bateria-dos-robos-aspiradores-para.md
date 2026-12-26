@@ -2,7 +2,7 @@
 title: "Descubra o segredo para fazer durar o dobro a bateria dos Robôs Aspiradores para Iniciantes"
 description: "Descubra o segredo para fazer durar o dobro a bateria dos Robôs Aspiradores para Iniciantes"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-o-segredo-para-fazer-durar-o-dobro-a-bateria-dos-robos-aspiradores-para.jpg"
+heroImage: "https://images.pexels.com/photos/10567501/pexels-photo-10567501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "dicas de limpeza"

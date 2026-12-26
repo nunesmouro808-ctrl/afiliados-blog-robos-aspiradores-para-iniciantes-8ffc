@@ -2,7 +2,7 @@
 title: "Qual o melhor tipo de piso para otimizar o trabalho dos Robôs Aspiradores para Iniciantes?"
 description: "Descubra o melhor tipo de piso para otimizar o trabalho dos robôs aspiradores e deixe sua casa sempre limpa."
 pubDate: "2026-12-26"
-heroImage: "/images/qual-o-melhor-tipo-de-piso-para-otimizar-o-trabalho-dos-robos-aspiradores-para-i.jpg"
+heroImage: "https://images.pexels.com/photos/6856820/pexels-photo-6856820.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robo-aspirador"
   - "pisos-para-robo-aspirador"

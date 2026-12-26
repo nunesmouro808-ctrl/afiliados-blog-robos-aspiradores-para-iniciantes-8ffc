@@ -2,7 +2,7 @@
 title: "Desvendando os Robôs Aspiradores para Iniciantes: vale a pena aposentar a vassoura tradicional?"
 description: "Desvendando os Robôs Aspiradores para Iniciantes: vale a pena aposentar a vassoura tradicional?"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-os-robos-aspiradores-para-iniciantes-vale-a-pena-aposentar-a-vassour.jpg"
+heroImage: "https://images.pexels.com/photos/6856821/pexels-photo-6856821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "desvendando"
   - "robos"

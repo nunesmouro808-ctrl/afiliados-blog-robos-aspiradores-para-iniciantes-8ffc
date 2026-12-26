@@ -2,7 +2,7 @@
 title: "Comparativo direto: Robôs Aspiradores para Iniciantes vs. modelos premium, qual a diferença real?"
 description: "Comparativo direto: Robôs Aspiradores para Iniciantes vs. modelos premium, qual a diferença real?"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-direto-robos-aspiradores-para-iniciantes-vs-modelos-premium-qual-a-d.jpg"
+heroImage: "https://images.pexels.com/photos/7641488/pexels-photo-7641488.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "limpeza automática"
   - "robôs aspiradores"

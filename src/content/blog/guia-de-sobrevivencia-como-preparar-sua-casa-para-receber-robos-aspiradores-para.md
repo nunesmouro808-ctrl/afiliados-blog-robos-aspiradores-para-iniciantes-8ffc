@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência: como preparar sua casa para receber Robôs Aspiradores para Iniciantes"
 description: "Guia de sobrevivência: como preparar sua casa para receber Robôs Aspiradores para Iniciantes"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-sobrevivencia-como-preparar-sua-casa-para-receber-robos-aspiradores-para.jpg"
+heroImage: "https://images.pexels.com/photos/23224679/pexels-photo-23224679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "sobrevivencia"

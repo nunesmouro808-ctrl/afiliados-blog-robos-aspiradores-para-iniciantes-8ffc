@@ -2,7 +2,7 @@
 title: "Erro fatal: por que 90% das pessoas escolhem errado seus primeiros Robôs Aspiradores para Iniciantes"
 description: "Erro fatal: por que 90% das pessoas escolhem errado seus primeiros Robôs Aspiradores para Iniciantes"
 pubDate: "2026-12-26"
-heroImage: "/images/erro-fatal-por-que-90-das-pessoas-escolhem-errado-seus-primeiros-robos-aspirador.jpg"
+heroImage: "https://images.pexels.com/photos/5699181/pexels-photo-5699181.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador para iniciantes"
   - "dicas de compra"

@@ -2,7 +2,7 @@
 title: "Será que Robôs Aspiradores para Iniciantes funcionam em casas com pets e muito pelo?"
 description: "Será que Robôs Aspiradores para Iniciantes funcionam em casas com pets e muito pelo?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-robos-aspiradores-para-iniciantes-funcionam-em-casas-com-pets-e-muito-p.jpg"
+heroImage: "https://images.pexels.com/photos/6856823/pexels-photo-6856823.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza casa pet"

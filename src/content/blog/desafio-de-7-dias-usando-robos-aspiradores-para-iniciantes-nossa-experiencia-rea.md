@@ -2,7 +2,7 @@
 title: "Desafio de 7 dias usando Robôs Aspiradores para Iniciantes: nossa experiência real"
 description: "Desafio de 7 dias usando Robôs Aspiradores para Iniciantes: nossa experiência real"
 pubDate: "2026-12-26"
-heroImage: "/images/desafio-de-7-dias-usando-robos-aspiradores-para-iniciantes-nossa-experiencia-rea.jpg"
+heroImage: "https://images.pexels.com/photos/10567501/pexels-photo-10567501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robôs Aspiradores"
   - "Limpeza Automática"

@@ -2,7 +2,7 @@
 title: "Por dentro da tecnologia: como funcionam os sensores dos Robôs Aspiradores para Iniciantes"
 description: "Por dentro da tecnologia: como funcionam os sensores dos Robôs Aspiradores para Iniciantes"
 pubDate: "2026-12-26"
-heroImage: "/images/por-dentro-da-tecnologia-como-funcionam-os-sensores-dos-robos-aspiradores-para-i.jpg"
+heroImage: "https://images.pexels.com/photos/35686437/pexels-photo-35686437.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "tecnologia limpeza inteligente"

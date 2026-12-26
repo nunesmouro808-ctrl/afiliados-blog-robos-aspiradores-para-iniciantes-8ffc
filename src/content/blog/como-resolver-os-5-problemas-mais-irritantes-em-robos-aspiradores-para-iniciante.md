@@ -2,7 +2,7 @@
 title: "Como resolver os 5 problemas mais irritantes em Robôs Aspiradores para Iniciantes"
 description: "Como resolver os 5 problemas mais irritantes em Robôs Aspiradores para Iniciantes"
 pubDate: "2026-12-26"
-heroImage: "/images/como-resolver-os-5-problemas-mais-irritantes-em-robos-aspiradores-para-iniciante.jpg"
+heroImage: "https://images.pexels.com/photos/6856821/pexels-photo-6856821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspiradores"
   - "Limpeza Automática"

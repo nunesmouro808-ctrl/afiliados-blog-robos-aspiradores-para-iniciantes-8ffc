@@ -2,7 +2,7 @@
 title: "Robôs Aspiradores para Iniciantes: 7 verdades inconvenientes que ninguém te conta antes da compra"
 description: "Robôs Aspiradores para Iniciantes: 7 verdades inconvenientes que ninguém te conta antes da compra"
 pubDate: "2026-12-26"
-heroImage: "/images/robos-aspiradores-para-iniciantes-7-verdades-inconvenientes-que-ninguem-te-conta.jpg"
+heroImage: "https://images.pexels.com/photos/23224679/pexels-photo-23224679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robôs Aspiradores"
   - "Limpeza Automática"

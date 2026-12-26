@@ -2,7 +2,7 @@
 title: "Proteja seu investimento: manutenção preventiva essencial para Robôs Aspiradores para Iniciantes"
 description: "Proteja seu investimento: manutenção preventiva essencial para Robôs Aspiradores para Iniciantes"
 pubDate: "2026-12-26"
-heroImage: "/images/proteja-seu-investimento-manutencao-preventiva-essencial-para-robos-aspiradores-.jpg"
+heroImage: "https://images.pexels.com/photos/6856824/pexels-photo-6856824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "manutenção preventiva robô aspirador"
   - "cuidados com robôs aspiradores"
