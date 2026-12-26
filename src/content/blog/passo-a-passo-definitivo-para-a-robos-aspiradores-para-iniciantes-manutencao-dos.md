@@ -2,7 +2,7 @@
 title: "Passo a passo definitivo para a Robôs Aspiradores para Iniciantes manutenção dos sensores antiqueda"
 description: "Passo a passo definitivo para a Robôs Aspiradores para Iniciantes manutenção dos sensores antiqueda"
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-definitivo-para-a-robos-aspiradores-para-iniciantes-manutencao-dos.jpg"
+heroImage: "https://images.pexels.com/photos/7641536/pexels-photo-7641536.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Manutenção Sensores Antiqueda"

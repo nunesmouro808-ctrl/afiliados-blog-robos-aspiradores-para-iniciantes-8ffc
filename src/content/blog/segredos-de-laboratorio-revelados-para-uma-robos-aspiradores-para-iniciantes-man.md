@@ -2,7 +2,7 @@
 title: "Segredos de laboratório revelados para uma Robôs Aspiradores para Iniciantes manutenção de nível profissional"
 description: "Segredos de laboratório revelados para uma Robôs Aspiradores para Iniciantes manutenção de nível profissional"
 pubDate: "2026-12-26"
-heroImage: "/images/segredos-de-laboratorio-revelados-para-uma-robos-aspiradores-para-iniciantes-man.jpg"
+heroImage: "https://images.pexels.com/photos/8438990/pexels-photo-8438990.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspiradora"
   - "manutenção profissional"

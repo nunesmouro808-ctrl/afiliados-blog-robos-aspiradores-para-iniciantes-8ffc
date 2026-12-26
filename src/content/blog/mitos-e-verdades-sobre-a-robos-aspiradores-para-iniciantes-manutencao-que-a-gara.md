@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre a Robôs Aspiradores para Iniciantes manutenção que a garantia não revela"
 description: "Mitos e verdades sobre a Robôs Aspiradores para Iniciantes manutenção que a garantia não revela"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-a-robos-aspiradores-para-iniciantes-manutencao-que-a-gara.jpg"
+heroImage: "https://images.pexels.com/photos/6856821/pexels-photo-6856821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

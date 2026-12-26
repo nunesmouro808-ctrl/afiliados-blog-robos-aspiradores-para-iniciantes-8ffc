@@ -2,7 +2,7 @@
 title: "Como fazer em casa a Robôs Aspiradores para Iniciantes manutenção sem gastar com assistência técnica"
 description: "Como fazer em casa a Robôs Aspiradores para Iniciantes manutenção sem gastar com assistência técnica"
 pubDate: "2026-12-26"
-heroImage: "/images/como-fazer-em-casa-a-robos-aspiradores-para-iniciantes-manutencao-sem-gastar-com.jpg"
+heroImage: "https://images.pexels.com/photos/7641409/pexels-photo-7641409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "fazer"

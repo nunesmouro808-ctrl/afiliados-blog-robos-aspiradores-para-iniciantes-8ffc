@@ -2,7 +2,7 @@
 title: "Limpeza profunda ou troca de peças? Entenda a lógica da Robôs Aspiradores para Iniciantes manutenção"
 description: "Limpeza profunda ou troca de peças? Entenda a lógica da Robôs Aspiradores para Iniciantes manutenção"
 pubDate: "2026-12-26"
-heroImage: "/images/limpeza-profunda-ou-troca-de-pecas-entenda-a-logica-da-robos-aspiradores-para-in.jpg"
+heroImage: "https://images.pexels.com/photos/4107280/pexels-photo-4107280.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "manutenção"

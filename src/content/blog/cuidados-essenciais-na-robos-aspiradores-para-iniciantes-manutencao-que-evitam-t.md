@@ -2,7 +2,7 @@
 title: "Cuidados essenciais na Robôs Aspiradores para Iniciantes manutenção que evitam travamentos na escova central"
 description: "Cuidados essenciais na Robôs Aspiradores para Iniciantes manutenção que evitam travamentos na escova central"
 pubDate: "2026-12-26"
-heroImage: "/images/cuidados-essenciais-na-robos-aspiradores-para-iniciantes-manutencao-que-evitam-t.jpg"
+heroImage: "https://images.pexels.com/photos/6856823/pexels-photo-6856823.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robôs Aspiradores"
   - "Manutenção"

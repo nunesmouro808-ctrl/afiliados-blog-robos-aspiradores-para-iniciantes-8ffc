@@ -2,7 +2,7 @@
 title: "Checklist infalível de Robôs Aspiradores para Iniciantes manutenção para quem nunca mexeu em eletrônicos"
 description: "Checklist infalível de Robôs Aspiradores para Iniciantes manutenção para quem nunca mexeu em eletrônicos"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-infalivel-de-robos-aspiradores-para-iniciantes-manutencao-para-quem-nu.jpg"
+heroImage: "https://images.pexels.com/photos/4107248/pexels-photo-4107248.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robôs Aspiradores"
   - "Manutenção de Eletrônicos"

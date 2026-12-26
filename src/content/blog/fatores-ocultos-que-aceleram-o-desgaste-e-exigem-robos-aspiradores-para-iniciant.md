@@ -2,7 +2,7 @@
 title: "Fatores ocultos que aceleram o desgaste e exigem Robôs Aspiradores para Iniciantes manutenção urgente"
 description: "Fatores ocultos que aceleram o desgaste e exigem Robôs Aspiradores para Iniciantes manutenção urgente"
 pubDate: "2026-12-26"
-heroImage: "/images/fatores-ocultos-que-aceleram-o-desgaste-e-exigem-robos-aspiradores-para-iniciant.jpg"
+heroImage: "https://images.pexels.com/photos/40645001/pexels-photo-40645001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô aspirador"
   - "manutenção preventiva"

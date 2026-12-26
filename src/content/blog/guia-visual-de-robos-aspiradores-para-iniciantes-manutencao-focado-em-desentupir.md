@@ -2,7 +2,7 @@
 title: "Guia visual de Robôs Aspiradores para Iniciantes manutenção focado em desentupir dutos de sucção"
 description: "Guia visual de Robôs Aspiradores para Iniciantes manutenção focado em desentupir dutos de sucção"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-visual-de-robos-aspiradores-para-iniciantes-manutencao-focado-em-desentupir.jpg"
+heroImage: "https://images.pexels.com/photos/40645001/pexels-photo-40645001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "limpeza"
   - "desentupimento"

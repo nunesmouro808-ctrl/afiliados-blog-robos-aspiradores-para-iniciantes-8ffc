@@ -2,7 +2,7 @@
 title: "Baterias viciadas: como evitar o pior na sua rotina de Robôs Aspiradores para Iniciantes manutenção"
 description: "Baterias viciadas: como evitar o pior na sua rotina de Robôs Aspiradores para Iniciantes manutenção"
 pubDate: "2026-12-26"
-heroImage: "/images/baterias-viciadas-como-evitar-o-pior-na-sua-rotina-de-robos-aspiradores-para-ini.jpg"
+heroImage: "https://images.pexels.com/photos/10567500/pexels-photo-10567500.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "bateria de robot aspirador"
   - "dicas para cuidar do robô aspirador"

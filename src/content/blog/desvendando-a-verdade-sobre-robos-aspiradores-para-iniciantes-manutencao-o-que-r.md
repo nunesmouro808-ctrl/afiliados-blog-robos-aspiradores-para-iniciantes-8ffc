@@ -2,7 +2,7 @@
 title: "Desvendando a verdade sobre Robôs Aspiradores para Iniciantes manutenção: o que realmente estraga o motor?"
 description: "Desvendando a verdade sobre Robôs Aspiradores para Iniciantes manutenção: o que realmente estraga o motor?"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-a-verdade-sobre-robos-aspiradores-para-iniciantes-manutencao-o-que-r.jpg"
+heroImage: "https://images.pexels.com/photos/10567507/pexels-photo-10567507.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Manutenção de Equipamentos Elétricos"

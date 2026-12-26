@@ -2,7 +2,7 @@
 title: "Transforme sua casa em uma oficina expressa de Robôs Aspiradores para Iniciantes manutenção com estas 5 ferramentas"
 description: "Transforme sua casa em uma oficina expressa de Robôs Aspiradores para Iniciantes manutenção com estas 5 ferramentas"
 pubDate: "2026-12-26"
-heroImage: "/images/transforme-sua-casa-em-uma-oficina-expressa-de-robos-aspiradores-para-iniciantes.jpg"
+heroImage: "https://images.pexels.com/photos/40644997/pexels-photo-40644997.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Manutenção de Casa Inteligente"

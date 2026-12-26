@@ -2,7 +2,7 @@
 title: "Análise sincera: a dificuldade real na Robôs Aspiradores para Iniciantes manutenção para casas com pets"
 description: "Análise sincera: a dificuldade real na Robôs Aspiradores para Iniciantes manutenção para casas com pets"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-sincera-a-dificuldade-real-na-robos-aspiradores-para-iniciantes-manutenc.jpg"
+heroImage: "https://images.pexels.com/photos/10567507/pexels-photo-10567507.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "pets"

@@ -2,7 +2,7 @@
 title: "Evite prejuízos absurdos aplicando este cronograma inteligente de Robôs Aspiradores para Iniciantes manutenção"
 description: "Evite prejuízos absurdos aplicando este cronograma inteligente de Robôs Aspiradores para Iniciantes manutenção"
 pubDate: "2026-12-26"
-heroImage: "/images/evite-prejuizos-absurdos-aplicando-este-cronograma-inteligente-de-robos-aspirado.jpg"
+heroImage: "https://images.pexels.com/photos/7641409/pexels-photo-7641409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspiradores"
   - "Manutenção Preventiva"

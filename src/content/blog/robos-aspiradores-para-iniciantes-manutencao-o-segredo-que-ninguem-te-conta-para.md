@@ -2,7 +2,7 @@
 title: "Robôs Aspiradores para Iniciantes manutenção: o segredo que ninguém te conta para dobrar a vida útil do aparelho"
 description: "Robôs Aspiradores para Iniciantes manutenção: o segredo que ninguém te conta para dobrar a vida útil do aparelho"
 pubDate: "2026-12-26"
-heroImage: "/images/robos-aspiradores-para-iniciantes-manutencao-o-segredo-que-ninguem-te-conta-para.jpg"
+heroImage: "https://images.pexels.com/photos/7641262/pexels-photo-7641262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robo Aspiradores"
   - "Manutencao De Eletrodomesticos"

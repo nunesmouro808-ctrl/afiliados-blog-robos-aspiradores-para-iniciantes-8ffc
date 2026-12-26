@@ -2,7 +2,7 @@
 title: "Erros absurdos na Robôs Aspiradores para Iniciantes manutenção que podem queimar sua placa principal"
 description: "Erros absurdos na Robôs Aspiradores para Iniciantes manutenção que podem queimar sua placa principal"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-absurdos-na-robos-aspiradores-para-iniciantes-manutencao-que-podem-queimar.jpg"
+heroImage: "https://images.pexels.com/photos/10567501/pexels-photo-10567501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "dicas de limpeza"

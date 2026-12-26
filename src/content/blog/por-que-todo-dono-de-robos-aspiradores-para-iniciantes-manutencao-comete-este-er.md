@@ -2,7 +2,7 @@
 title: "Por que todo dono de Robôs Aspiradores para Iniciantes manutenção comete este erro fatal no primeiro mês?"
 description: "Por que todo dono de Robôs Aspiradores para Iniciantes manutenção comete este erro fatal no primeiro mês?"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-todo-dono-de-robos-aspiradores-para-iniciantes-manutencao-comete-este-er.jpg"
+heroImage: "https://images.pexels.com/photos/4107244/pexels-photo-4107244.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robôs Aspiradores"
   - "Manutenção Inicial"

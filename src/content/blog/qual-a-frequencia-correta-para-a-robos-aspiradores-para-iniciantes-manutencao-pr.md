@@ -2,7 +2,7 @@
 title: "Qual a frequência correta para a Robôs Aspiradores para Iniciantes manutenção preventiva e corretiva?"
 description: "Qual a frequência correta para a Robôs Aspiradores para Iniciantes manutenção preventiva e corretiva?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-a-frequencia-correta-para-a-robos-aspiradores-para-iniciantes-manutencao-pr.jpg"
+heroImage: "https://images.pexels.com/photos/10567507/pexels-photo-10567507.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "manutenção preventiva"
