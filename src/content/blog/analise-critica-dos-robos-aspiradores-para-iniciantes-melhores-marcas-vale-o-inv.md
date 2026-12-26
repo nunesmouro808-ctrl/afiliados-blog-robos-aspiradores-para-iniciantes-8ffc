@@ -2,7 +2,7 @@
 title: "Análise crítica dos Robôs Aspiradores para Iniciantes melhores marcas: vale o investimento?"
 description: "Análise crítica dos Robôs Aspiradores para Iniciantes melhores marcas: vale o investimento?"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-critica-dos-robos-aspiradores-para-iniciantes-melhores-marcas-vale-o-inv.jpg"
+heroImage: "https://images.pexels.com/photos/10567503/pexels-photo-10567503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robo aspirador"
   - "iniciantes"

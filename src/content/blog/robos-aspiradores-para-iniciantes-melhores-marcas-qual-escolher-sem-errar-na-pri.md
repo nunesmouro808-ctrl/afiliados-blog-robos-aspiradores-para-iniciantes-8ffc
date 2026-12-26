@@ -2,7 +2,7 @@
 title: "Robôs Aspiradores para Iniciantes melhores marcas: qual escolher sem errar na primeira compra?"
 description: "Robôs Aspiradores para Iniciantes melhores marcas: qual escolher sem errar na primeira compra?"
 pubDate: "2026-12-26"
-heroImage: "/images/robos-aspiradores-para-iniciantes-melhores-marcas-qual-escolher-sem-errar-na-pri.jpg"
+heroImage: "https://images.pexels.com/photos/4112724/pexels-photo-4112724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "iniciantes"

@@ -2,7 +2,7 @@
 title: "Desvendando os Robôs Aspiradores para Iniciantes melhores marcas: o que ninguém te conta"
 description: "Desvendando os Robôs Aspiradores para Iniciantes melhores marcas: o que ninguém te conta"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-os-robos-aspiradores-para-iniciantes-melhores-marcas-o-que-ninguem-t.jpg"
+heroImage: "https://images.pexels.com/photos/7641001/pexels-photo-7641001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "iRobot Roomba"
