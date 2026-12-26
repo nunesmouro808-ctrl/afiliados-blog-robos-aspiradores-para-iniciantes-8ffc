@@ -2,7 +2,7 @@
 title: "12 Recursos Indispensáveis que Todo Bom Robôs Aspiradores para Iniciantes guia de compra Precisa Ter"
 description: "12 Recursos Indispensáveis que Todo Bom Robôs Aspiradores para Iniciantes guia de compra Precisa Ter"
 pubDate: "2026-12-26"
-heroImage: "/images/12-recursos-indispensaveis-que-todo-bom-robos-aspiradores-para-iniciantes-guia-d.jpg"
+heroImage: "https://images.pexels.com/photos/10567503/pexels-photo-10567503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robo Aspirador"
   - "Limpeza Automática"

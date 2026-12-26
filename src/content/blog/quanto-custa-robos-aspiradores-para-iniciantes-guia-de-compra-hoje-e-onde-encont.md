@@ -2,7 +2,7 @@
 title: "Quanto Custa Robôs Aspiradores para Iniciantes guia de compra Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Robôs Aspiradores para Iniciantes guia de compra Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-26"
-heroImage: "/images/quanto-custa-robos-aspiradores-para-iniciantes-guia-de-compra-hoje-e-onde-encont.jpg"
+heroImage: "https://images.pexels.com/photos/5699181/pexels-photo-5699181.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robos Aspiradores"
   - "Economia em Casa"

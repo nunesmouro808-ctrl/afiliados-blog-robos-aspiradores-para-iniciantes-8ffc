@@ -2,7 +2,7 @@
 title: "Cuidado Antes de Comprar Robôs Aspiradores para Iniciantes guia de compra: 7 Erros Que Quase Todo Mundo Comete"
 description: "Cuidado Antes de Comprar Robôs Aspiradores para Iniciantes guia de compra: 7 Erros Que Quase Todo Mundo Comete"
 pubDate: "2026-12-26"
-heroImage: "/images/cuidado-antes-de-comprar-robos-aspiradores-para-iniciantes-guia-de-compra-7-erro.jpg"
+heroImage: "https://images.pexels.com/photos/7641526/pexels-photo-7641526.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robo-aspirador"
   - "limpeza-residencial"

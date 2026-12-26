@@ -2,7 +2,7 @@
 title: "É Bom Mesmo ou Puro Marketing? Raio-X de Robôs Aspiradores para Iniciantes guia de compra"
 description: "É Bom Mesmo ou Puro Marketing? Raio-X de Robôs Aspiradores para Iniciantes guia de compra"
 pubDate: "2026-12-26"
-heroImage: "/images/e-bom-mesmo-ou-puro-marketing-raio-x-de-robos-aspiradores-para-iniciantes-guia-d.jpg"
+heroImage: "https://images.pexels.com/photos/10567499/pexels-photo-10567499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "tecnologia residencial"
