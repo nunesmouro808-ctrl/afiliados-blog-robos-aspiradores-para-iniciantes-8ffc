@@ -2,7 +2,7 @@
 title: "Quanto Custa Robôs Aspiradores para Iniciantes comparativos Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Robôs Aspiradores para Iniciantes comparativos Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-26"
-heroImage: "/images/quanto-custa-robos-aspiradores-para-iniciantes-comparativos-hoje-e-onde-encontra.jpg"
+heroImage: "https://images.pexels.com/photos/10567503/pexels-photo-10567503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robo aspirador"
   - "iniciantes"

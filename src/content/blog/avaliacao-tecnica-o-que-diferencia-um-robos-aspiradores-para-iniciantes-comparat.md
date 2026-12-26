@@ -2,7 +2,7 @@
 title: "Avaliação Técnica: O Que Diferencia um Robôs Aspiradores para Iniciantes comparativos Comum de um Profissional"
 description: "Avaliação Técnica: O Que Diferencia um Robôs Aspiradores para Iniciantes comparativos Comum de um Profissional"
 pubDate: "2026-12-26"
-heroImage: "/images/avaliacao-tecnica-o-que-diferencia-um-robos-aspiradores-para-iniciantes-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/10567506/pexels-photo-10567506.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robôs Aspiradores"
   - "Limpeza Doméstica"

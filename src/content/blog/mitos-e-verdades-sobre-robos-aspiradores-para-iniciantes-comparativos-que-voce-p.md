@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Robôs Aspiradores para Iniciantes comparativos que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Robôs Aspiradores para Iniciantes comparativos que Você Precisa Saber"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-robos-aspiradores-para-iniciantes-comparativos-que-voce-p.jpg"
+heroImage: "https://images.pexels.com/photos/40645001/pexels-photo-40645001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza residencial"

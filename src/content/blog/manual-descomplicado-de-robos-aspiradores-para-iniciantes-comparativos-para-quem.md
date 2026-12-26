@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Robôs Aspiradores para Iniciantes comparativos para Quem Tem Pressa"
 description: "Manual Descomplicado de Robôs Aspiradores para Iniciantes comparativos para Quem Tem Pressa"
 pubDate: "2026-12-26"
-heroImage: "/images/manual-descomplicado-de-robos-aspiradores-para-iniciantes-comparativos-para-quem.jpg"
+heroImage: "https://images.pexels.com/photos/10567501/pexels-photo-10567501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Limpeza Automática"

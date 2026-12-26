@@ -2,7 +2,7 @@
 title: "Prós e Contras de Robôs Aspiradores para Iniciantes comparativos: A Verdade Sem Enrolação"
 description: "Prós e Contras de Robôs Aspiradores para Iniciantes comparativos: A Verdade Sem Enrolação"
 pubDate: "2026-12-26"
-heroImage: "/images/pros-e-contras-de-robos-aspiradores-para-iniciantes-comparativos-a-verdade-sem-e.jpg"
+heroImage: "https://images.pexels.com/photos/10567501/pexels-photo-10567501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Limpeza Doméstica"

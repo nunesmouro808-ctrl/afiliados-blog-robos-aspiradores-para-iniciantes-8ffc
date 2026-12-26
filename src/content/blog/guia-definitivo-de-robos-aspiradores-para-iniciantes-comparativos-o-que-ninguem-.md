@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Robôs Aspiradores para Iniciantes comparativos: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Robôs Aspiradores para Iniciantes comparativos: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-definitivo-de-robos-aspiradores-para-iniciantes-comparativos-o-que-ninguem-.jpg"
+heroImage: "https://images.pexels.com/photos/40645001/pexels-photo-40645001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robôs Aspiradores"
   - "Limpeza Doméstica Automatizada"

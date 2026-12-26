@@ -2,7 +2,7 @@
 title: "Alternativas a Robôs Aspiradores para Iniciantes comparativos: Opções Econômicas Que Surpreendem"
 description: "Descubra as melhores alternativas econômicas aos robôs aspiradores para iniciantes. Compare opções e escolha a melhor limpeza inteligente sem gastar muito."
 pubDate: "2026-12-26"
-heroImage: "/images/alternativas-a-robos-aspiradores-para-iniciantes-comparativos-opcoes-economicas-.jpg"
+heroImage: "https://images.pexels.com/photos/36714300/pexels-photo-36714300.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "economia doméstica"
   - "ferramenta de limpeza"

@@ -2,7 +2,7 @@
 title: "Os 5 Melhores Modelos de Robôs Aspiradores para Iniciantes comparativos com Ótimo Custo-Benefício"
 description: "Os 5 Melhores Modelos de Robôs Aspiradores para Iniciantes comparativos com Ótimo Custo-Benefício"
 pubDate: "2026-12-26"
-heroImage: "/images/os-5-melhores-modelos-de-robos-aspiradores-para-iniciantes-comparativos-com-otim.jpg"
+heroImage: "https://images.pexels.com/photos/40645001/pexels-photo-40645001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "custo-benefício"

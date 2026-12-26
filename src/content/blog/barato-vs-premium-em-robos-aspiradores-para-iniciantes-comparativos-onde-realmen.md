@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Robôs Aspiradores para Iniciantes comparativos: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Robôs Aspiradores para Iniciantes comparativos: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-26"
-heroImage: "/images/barato-vs-premium-em-robos-aspiradores-para-iniciantes-comparativos-onde-realmen.jpg"
+heroImage: "https://images.pexels.com/photos/6856824/pexels-photo-6856824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "barato vs premium"

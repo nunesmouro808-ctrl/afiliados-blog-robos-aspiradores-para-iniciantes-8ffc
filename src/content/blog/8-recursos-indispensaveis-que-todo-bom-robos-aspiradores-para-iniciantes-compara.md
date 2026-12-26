@@ -2,7 +2,7 @@
 title: "8 Recursos Indispensáveis que Todo Bom Robôs Aspiradores para Iniciantes comparativos Precisa Ter"
 description: "Descubra os recursos indispensáveis que todo bom aspirador robô deve ter e evite arrependimentos na hora da compra."
 pubDate: "2026-12-26"
-heroImage: "/images/8-recursos-indispensaveis-que-todo-bom-robos-aspiradores-para-iniciantes-compara.jpg"
+heroImage: "https://images.pexels.com/photos/23224679/pexels-photo-23224679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza inteligente"

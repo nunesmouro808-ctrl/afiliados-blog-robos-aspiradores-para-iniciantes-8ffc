@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Robôs Aspiradores para Iniciantes comparativos Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Robôs Aspiradores para Iniciantes comparativos Respondidas por Especialistas"
 pubDate: "2026-12-26"
-heroImage: "/images/perguntas-frequentes-sobre-robos-aspiradores-para-iniciantes-comparativos-respon.jpg"
+heroImage: "https://images.pexels.com/photos/7641488/pexels-photo-7641488.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "tecnologia residencial"
