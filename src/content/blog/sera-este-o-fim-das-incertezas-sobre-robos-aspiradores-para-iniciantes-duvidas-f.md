@@ -2,7 +2,7 @@
 title: "Será este o fim das incertezas sobre Robôs Aspiradores para Iniciantes dúvidas frequentes?"
 description: "Será este o fim das incertezas sobre Robôs Aspiradores para Iniciantes dúvidas frequentes?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-este-o-fim-das-incertezas-sobre-robos-aspiradores-para-iniciantes-duvidas-f.jpg"
+heroImage: "https://images.pexels.com/photos/4107241/pexels-photo-4107241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "iniciantes"

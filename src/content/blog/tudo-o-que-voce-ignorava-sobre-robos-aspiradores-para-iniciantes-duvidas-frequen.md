@@ -2,7 +2,7 @@
 title: "Tudo o que você ignorava sobre Robôs Aspiradores para Iniciantes dúvidas frequentes em um só lugar"
 description: "Descubra os segredos dos melhores robôs aspiradores no mercado. Saiba como escolher o modelo certo para a sua necessidade, veja dicas essenciais e economize tempo com nossa tabela comparativa."
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-ignorava-sobre-robos-aspiradores-para-iniciantes-duvidas-frequen.jpg"
+heroImage: "https://images.pexels.com/photos/6856824/pexels-photo-6856824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

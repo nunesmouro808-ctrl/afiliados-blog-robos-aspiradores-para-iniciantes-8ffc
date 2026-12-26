@@ -2,7 +2,7 @@
 title: "Erros mais comuns que cometemos ao tirar Robôs Aspiradores para Iniciantes dúvidas frequentes"
 description: "Erros mais comuns que cometemos ao tirar Robôs Aspiradores para Iniciantes dúvidas frequentes"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-mais-comuns-que-cometemos-ao-tirar-robos-aspiradores-para-iniciantes-duvid.jpg"
+heroImage: "https://images.pexels.com/photos/7641001/pexels-photo-7641001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "limpeza automática"

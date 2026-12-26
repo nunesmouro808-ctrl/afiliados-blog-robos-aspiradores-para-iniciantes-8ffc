@@ -2,7 +2,7 @@
 title: "Robôs Aspiradores para Iniciantes dúvidas frequentes: O que ninguém te conta antes de comprar"
 description: "Robôs Aspiradores para Iniciantes dúvidas frequentes: O que ninguém te conta antes de comprar"
 pubDate: "2026-12-26"
-heroImage: "/images/robos-aspiradores-para-iniciantes-duvidas-frequentes-o-que-ninguem-te-conta-ante.jpg"
+heroImage: "https://images.pexels.com/photos/6856821/pexels-photo-6856821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

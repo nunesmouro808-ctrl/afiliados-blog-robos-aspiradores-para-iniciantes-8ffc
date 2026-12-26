@@ -2,7 +2,7 @@
 title: "Manual de sobrevivência respondendo Robôs Aspiradores para Iniciantes dúvidas frequentes"
 description: "Domine os segredos para escolher e utilizar robôs aspiradores com eficiência. Descubra dicas práticas sobre as melhores marcas e modelos disponíveis no mercado."
 pubDate: "2026-12-26"
-heroImage: "/images/manual-de-sobrevivencia-respondendo-robos-aspiradores-para-iniciantes-duvidas-fr.jpg"
+heroImage: "https://images.pexels.com/photos/10567506/pexels-photo-10567506.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

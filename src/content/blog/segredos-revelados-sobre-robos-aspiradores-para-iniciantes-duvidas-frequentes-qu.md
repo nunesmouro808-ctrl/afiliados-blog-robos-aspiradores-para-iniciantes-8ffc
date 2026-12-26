@@ -2,7 +2,7 @@
 title: "Segredos revelados sobre Robôs Aspiradores para Iniciantes dúvidas frequentes que os fabricantes escondem"
 description: "Segredos revelados sobre Robôs Aspiradores para Iniciantes dúvidas frequentes que os fabricantes escondem"
 pubDate: "2026-12-26"
-heroImage: "/images/segredos-revelados-sobre-robos-aspiradores-para-iniciantes-duvidas-frequentes-qu.jpg"
+heroImage: "https://images.pexels.com/photos/10567503/pexels-photo-10567503.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "segredos"
   - "revelados"

@@ -2,7 +2,7 @@
 title: "Como resolver de vez Robôs Aspiradores para Iniciantes dúvidas frequentes sem complicação"
 description: "Descubra as respostas para suas dúvidas sobre robôs aspiradores e aprenda a fazer uma escolha informada que atenda às necessidades da sua casa."
 pubDate: "2026-12-26"
-heroImage: "/images/como-resolver-de-vez-robos-aspiradores-para-iniciantes-duvidas-frequentes-sem-co.jpg"
+heroImage: "https://images.pexels.com/photos/40645001/pexels-photo-40645001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "compras inteligentes"

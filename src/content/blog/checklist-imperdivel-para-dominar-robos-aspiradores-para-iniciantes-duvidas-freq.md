@@ -2,7 +2,7 @@
 title: "Checklist imperdível para dominar Robôs Aspiradores para Iniciantes dúvidas frequentes sem esforço"
 description: "Checklist imperdível para dominar Robôs Aspiradores para Iniciantes dúvidas frequentes sem esforço"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-imperdivel-para-dominar-robos-aspiradores-para-iniciantes-duvidas-freq.jpg"
+heroImage: "https://images.pexels.com/photos/7641409/pexels-photo-7641409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Limpeza Doméstica Automática"

@@ -2,7 +2,7 @@
 title: "Comparativo prático respondendo Robôs Aspiradores para Iniciantes dúvidas frequentes reais"
 description: "Comparativo prático respondendo Robôs Aspiradores para Iniciantes dúvidas frequentes reais"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-pratico-respondendo-robos-aspiradores-para-iniciantes-duvidas-freque.jpg"
+heroImage: "https://images.pexels.com/photos/10567499/pexels-photo-10567499.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Limpeza Inteligente"

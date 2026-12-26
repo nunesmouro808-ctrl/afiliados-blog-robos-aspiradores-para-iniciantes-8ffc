@@ -2,7 +2,7 @@
 title: "Passo a passo definitivo para esclarecer Robôs Aspiradores para Iniciantes dúvidas frequentes"
 description: "Esclareça suas dúvidas sobre robôs aspiradores e descubra como escolher o modelo perfeito para sua casa. Neste guia completo, aprenda tudo que precisa saber."
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-definitivo-para-esclarecer-robos-aspiradores-para-iniciantes-duvid.jpg"
+heroImage: "https://images.pexels.com/photos/10567358/pexels-photo-10567358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robot-vacuum-cleaner-guide"
   - "home-cleaning-robots"

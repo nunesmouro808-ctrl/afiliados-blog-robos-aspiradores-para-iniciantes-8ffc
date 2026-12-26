@@ -2,7 +2,7 @@
 title: "Análise sincera desvendando Robôs Aspiradores para Iniciantes dúvidas frequentes em detalhes"
 description: "Análise sincera desvendando Robôs Aspiradores para Iniciantes dúvidas frequentes em detalhes"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-sincera-desvendando-robos-aspiradores-para-iniciantes-duvidas-frequentes.jpg"
+heroImage: "https://images.pexels.com/photos/4107248/pexels-photo-4107248.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô aspirador"
   - "limpeza automática"

@@ -2,7 +2,7 @@
 title: "Qual o segredo por trás de Robôs Aspiradores para Iniciantes dúvidas frequentes no dia a dia?"
 description: "Qual o segredo por trás de Robôs Aspiradores para Iniciantes dúvidas frequentes no dia a dia?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-o-segredo-por-tras-de-robos-aspiradores-para-iniciantes-duvidas-frequentes-.jpg"
+heroImage: "https://images.pexels.com/photos/6856824/pexels-photo-6856824.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "iniciantes"

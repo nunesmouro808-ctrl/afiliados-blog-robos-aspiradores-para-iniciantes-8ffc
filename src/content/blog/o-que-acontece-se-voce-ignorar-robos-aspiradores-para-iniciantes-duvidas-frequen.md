@@ -2,7 +2,7 @@
 title: "O que acontece se você ignorar Robôs Aspiradores para Iniciantes dúvidas frequentes hoje?"
 description: "O que acontece se você ignorar Robôs Aspiradores para Iniciantes dúvidas frequentes hoje?"
 pubDate: "2026-12-26"
-heroImage: "/images/o-que-acontece-se-voce-ignorar-robos-aspiradores-para-iniciantes-duvidas-frequen.jpg"
+heroImage: "https://images.pexels.com/photos/7641001/pexels-photo-7641001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "acontece"
   - "voce"

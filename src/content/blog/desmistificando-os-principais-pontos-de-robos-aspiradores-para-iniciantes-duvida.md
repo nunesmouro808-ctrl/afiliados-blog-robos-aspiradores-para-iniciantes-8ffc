@@ -2,7 +2,7 @@
 title: "Desmistificando os principais pontos de Robôs Aspiradores para Iniciantes dúvidas frequentes"
 description: "Desmistificando os principais pontos de Robôs Aspiradores para Iniciantes dúvidas frequentes"
 pubDate: "2026-12-26"
-heroImage: "/images/desmistificando-os-principais-pontos-de-robos-aspiradores-para-iniciantes-duvida.jpg"
+heroImage: "https://images.pexels.com/photos/23224679/pexels-photo-23224679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "iniciantes"

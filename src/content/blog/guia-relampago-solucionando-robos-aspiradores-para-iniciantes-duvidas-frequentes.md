@@ -2,7 +2,7 @@
 title: "Guia relâmpago solucionando Robôs Aspiradores para Iniciantes dúvidas frequentes para quem tem pressa"
 description: "Descubra tudo sobre robôs aspiradores em nosso guia completo. Resolvemos dúvidas frequentes e ajudamos você a tomar uma decisão informada."
 pubDate: "2026-12-26"
-heroImage: "/images/guia-relampago-solucionando-robos-aspiradores-para-iniciantes-duvidas-frequentes.jpg"
+heroImage: "https://images.pexels.com/photos/10567358/pexels-photo-10567358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

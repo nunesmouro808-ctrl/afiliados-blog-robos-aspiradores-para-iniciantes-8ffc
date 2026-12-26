@@ -2,7 +2,7 @@
 title: "Mitos e verdades chocantes sobre Robôs Aspiradores para Iniciantes dúvidas frequentes revelados"
 description: "Mitos e verdades chocantes sobre Robôs Aspiradores para Iniciantes dúvidas frequentes revelados"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-chocantes-sobre-robos-aspiradores-para-iniciantes-duvidas-frequ.jpg"
+heroImage: "https://images.pexels.com/photos/7641488/pexels-photo-7641488.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robôs aspiradores"
   - "limpeza doméstica"
