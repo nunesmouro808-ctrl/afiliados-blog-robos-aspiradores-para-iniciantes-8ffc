@@ -2,7 +2,7 @@
 title: "Robôs Aspiradores para Iniciantes problemas e soluções: o que ninguém te conta antes de comprar"
 description: "Robôs Aspiradores para Iniciantes problemas e soluções: o que ninguém te conta antes de comprar"
 pubDate: "2026-12-26"
-heroImage: "/images/robos-aspiradores-para-iniciantes-problemas-e-solucoes-o-que-ninguem-te-conta-an.jpg"
+heroImage: "https://images.pexels.com/photos/10567506/pexels-photo-10567506.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "compra inteligente"

@@ -2,7 +2,7 @@
 title: "Análise sincera: robôs aspiradores para iniciantes problemas e soluções sob a ótica do consumidor"
 description: "Análise sincera: robôs aspiradores para iniciantes problemas e soluções sob a ótica do consumidor"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-sincera-robos-aspiradores-para-iniciantes-problemas-e-solucoes-sob-a-oti.jpg"
+heroImage: "https://images.pexels.com/photos/40645001/pexels-photo-40645001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "analise"
   - "sincera"

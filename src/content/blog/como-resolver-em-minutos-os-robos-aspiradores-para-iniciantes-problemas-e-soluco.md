@@ -2,7 +2,7 @@
 title: "Como resolver em minutos os robôs aspiradores para iniciantes problemas e soluções mais irritantes"
 description: "Descubra as soluções mais eficazes para problemas comuns dos robôs aspiradores e otimize o desempenho do seu equipamento em minutos."
 pubDate: "2026-12-26"
-heroImage: "/images/como-resolver-em-minutos-os-robos-aspiradores-para-iniciantes-problemas-e-soluco.jpg"
+heroImage: "https://images.pexels.com/photos/7641262/pexels-photo-7641262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robot-vacuum-cleaning"
   - "home-automation-problems"

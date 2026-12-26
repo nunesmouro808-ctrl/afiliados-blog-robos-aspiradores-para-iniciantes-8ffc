@@ -2,7 +2,7 @@
 title: "Dores de cabeça com robôs aspiradores para iniciantes problemas e soluções descomplicadas"
 description: "Dores de cabeça com robôs aspiradores para iniciantes problemas e soluções descomplicadas"
 pubDate: "2026-12-26"
-heroImage: "/images/dores-de-cabeca-com-robos-aspiradores-para-iniciantes-problemas-e-solucoes-desco.jpg"
+heroImage: "https://images.pexels.com/photos/8566457/pexels-photo-8566457.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

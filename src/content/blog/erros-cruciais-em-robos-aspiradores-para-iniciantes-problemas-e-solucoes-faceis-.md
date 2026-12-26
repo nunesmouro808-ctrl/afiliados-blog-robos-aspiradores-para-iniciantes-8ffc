@@ -2,7 +2,7 @@
 title: "Erros cruciais em robôs aspiradores para iniciantes problemas e soluções fáceis de aplicar"
 description: "Erros cruciais em robôs aspiradores para iniciantes problemas e soluções fáceis de aplicar"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-cruciais-em-robos-aspiradores-para-iniciantes-problemas-e-solucoes-faceis-.jpg"
+heroImage: "https://images.pexels.com/photos/7641536/pexels-photo-7641536.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza doméstica"

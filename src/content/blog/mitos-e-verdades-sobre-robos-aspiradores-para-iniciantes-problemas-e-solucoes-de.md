@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre robôs aspiradores para iniciantes problemas e soluções definitivas"
 description: "Mitos e verdades sobre robôs aspiradores para iniciantes problemas e soluções definitivas"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-robos-aspiradores-para-iniciantes-problemas-e-solucoes-de.jpg"
+heroImage: "https://images.pexels.com/photos/7641488/pexels-photo-7641488.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza doméstica"

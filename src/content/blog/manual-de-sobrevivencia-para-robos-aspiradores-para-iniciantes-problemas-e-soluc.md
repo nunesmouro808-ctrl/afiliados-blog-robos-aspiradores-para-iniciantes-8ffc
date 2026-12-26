@@ -2,7 +2,7 @@
 title: "Manual de sobrevivência para robôs aspiradores para iniciantes problemas e soluções práticas"
 description: "Manual de sobrevivência para robôs aspiradores para iniciantes problemas e soluções práticas"
 pubDate: "2026-12-26"
-heroImage: "/images/manual-de-sobrevivencia-para-robos-aspiradores-para-iniciantes-problemas-e-soluc.jpg"
+heroImage: "https://images.pexels.com/photos/7641262/pexels-photo-7641262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

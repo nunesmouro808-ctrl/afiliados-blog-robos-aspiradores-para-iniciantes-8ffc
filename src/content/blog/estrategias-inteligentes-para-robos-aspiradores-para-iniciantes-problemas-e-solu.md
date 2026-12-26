@@ -2,7 +2,7 @@
 title: "Estratégias inteligentes para robôs aspiradores para iniciantes problemas e soluções de mapeamento"
 description: "Estratégias inteligentes para robôs aspiradores para iniciantes problemas e soluções de mapeamento"
 pubDate: "2026-12-26"
-heroImage: "/images/estrategias-inteligentes-para-robos-aspiradores-para-iniciantes-problemas-e-solu.jpg"
+heroImage: "https://images.pexels.com/photos/7641262/pexels-photo-7641262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "mapeamento inteligente"

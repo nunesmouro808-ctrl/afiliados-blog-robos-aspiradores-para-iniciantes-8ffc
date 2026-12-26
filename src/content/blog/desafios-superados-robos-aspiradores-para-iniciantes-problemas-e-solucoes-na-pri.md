@@ -2,7 +2,7 @@
 title: "Desafios superados: robôs aspiradores para iniciantes problemas e soluções na primeira semana"
 description: "Desafios superados: robôs aspiradores para iniciantes problemas e soluções na primeira semana"
 pubDate: "2026-12-26"
-heroImage: "/images/desafios-superados-robos-aspiradores-para-iniciantes-problemas-e-solucoes-na-pri.jpg"
+heroImage: "https://images.pexels.com/photos/7641488/pexels-photo-7641488.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "tecnologia doméstica"

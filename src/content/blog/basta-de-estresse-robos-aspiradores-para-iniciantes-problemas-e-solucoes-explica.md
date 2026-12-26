@@ -2,7 +2,7 @@
 title: "Basta de estresse: robôs aspiradores para iniciantes problemas e soluções explicadas passo a passo"
 description: "Reduza o estresse doméstico com um robô aspirador ideal. Descubra como escolher a melhor opção entre as diversas alternativas no mercado."
 pubDate: "2026-12-26"
-heroImage: "/images/basta-de-estresse-robos-aspiradores-para-iniciantes-problemas-e-solucoes-explica.jpg"
+heroImage: "https://images.pexels.com/photos/40645001/pexels-photo-40645001.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robôs Aspiradores"
   - "Limpeza Automatizada"

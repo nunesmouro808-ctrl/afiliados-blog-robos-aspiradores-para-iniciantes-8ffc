@@ -2,7 +2,7 @@
 title: "Será que vale a pena? Robôs aspiradores para iniciantes problemas e soluções avaliados"
 description: "Será que vale a pena? Robôs aspiradores para iniciantes problemas e soluções avaliados"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-vale-a-pena-robos-aspiradores-para-iniciantes-problemas-e-solucoes-aval.jpg"
+heroImage: "https://images.pexels.com/photos/10567358/pexels-photo-10567358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "sera"
   - "vale"

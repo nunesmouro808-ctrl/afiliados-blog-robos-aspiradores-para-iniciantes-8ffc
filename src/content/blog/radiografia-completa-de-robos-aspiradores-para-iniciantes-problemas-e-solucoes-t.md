@@ -2,7 +2,7 @@
 title: "Radiografia completa de robôs aspiradores para iniciantes problemas e soluções técnicas"
 description: "Radiografia completa de robôs aspiradores para iniciantes problemas e soluções técnicas"
 pubDate: "2026-12-26"
-heroImage: "/images/radiografia-completa-de-robos-aspiradores-para-iniciantes-problemas-e-solucoes-t.jpg"
+heroImage: "https://images.pexels.com/photos/23224679/pexels-photo-23224679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "limpeza automática"

@@ -2,7 +2,7 @@
 title: "Testando na prática robôs aspiradores para iniciantes problemas e soluções imediatas"
 description: "Testando na prática robôs aspiradores para iniciantes problemas e soluções imediatas"
 pubDate: "2026-12-26"
-heroImage: "/images/testando-na-pratica-robos-aspiradores-para-iniciantes-problemas-e-solucoes-imedi.jpg"
+heroImage: "https://images.pexels.com/photos/6856821/pexels-photo-6856821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "testando"
   - "pratica"

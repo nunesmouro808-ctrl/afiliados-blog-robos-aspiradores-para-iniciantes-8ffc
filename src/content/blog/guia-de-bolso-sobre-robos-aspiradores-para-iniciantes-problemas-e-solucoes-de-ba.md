@@ -2,7 +2,7 @@
 title: "Guia de bolso sobre robôs aspiradores para iniciantes problemas e soluções de bateria"
 description: "Guia de bolso sobre robôs aspiradores para iniciantes problemas e soluções de bateria"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-bolso-sobre-robos-aspiradores-para-iniciantes-problemas-e-solucoes-de-ba.jpg"
+heroImage: "https://images.pexels.com/photos/23224679/pexels-photo-23224679.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Robô Aspirador"
   - "Bateria"

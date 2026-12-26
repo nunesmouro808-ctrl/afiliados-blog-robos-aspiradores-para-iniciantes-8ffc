@@ -2,7 +2,7 @@
 title: "Salvação para a sua casa: robôs aspiradores para iniciantes problemas e soluções de limpeza"
 description: "Salvação para a sua casa: robôs aspiradores para iniciantes problemas e soluções de limpeza"
 pubDate: "2026-12-26"
-heroImage: "/images/salvacao-para-a-sua-casa-robos-aspiradores-para-iniciantes-problemas-e-solucoes-.jpg"
+heroImage: "https://images.pexels.com/photos/7641409/pexels-photo-7641409.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "robô aspirador"
   - "iniciantes"
